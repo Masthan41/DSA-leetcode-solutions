@@ -1,3 +1,11 @@
+/*
+LeetCode 2076 - Process Restricted Friend Requests
+Approach: Use Union-Find (Disjoint Set Union) to manage friend groups. For each request, check if the two users can be friends without violating any restrictions. If they can be friends, union their groups; otherwise, deny the request.
+
+Time Complexity: O(R * (log* N + K)), where R is the number of requests, N is the number of users, and K is the number of restrictions. The log* N term comes from the union-find operations.
+Space Complexity: O(N + K), where N is the number of users and K is the number of restrictions, for storing the parent and rank arrays, as well as the restrictions.
+*/
+
 class LC2076_RestrictedRequests {
     int[] parent;
     int[] rank;
