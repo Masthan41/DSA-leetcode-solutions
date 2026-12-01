@@ -1,3 +1,11 @@
+/*
+LeetCode 1201 - Ugly Number III
+Approach: First find the GCD and LCM of the given numbers a, b, c. Then use binary search to find the nth ugly number. The count function counts how many ugly numbers are there less than or equal to x using the inclusion-exclusion principle.
+
+Time Complexity: O(log(max(a, b, c) * n)) as we are performing binary search on the range of numbers and for each mid value, we are counting the number of ugly numbers less than or equal to mid.
+Space Complexity: O(1) as we are using only a few variables to store the GCD and LCM values.
+*/
+
 class LC1201_UglyNumberIII {
     private long ab, bc, ac, abc;
 
