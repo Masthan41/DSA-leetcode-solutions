@@ -1,5 +1,9 @@
-
-
+/*
+LeetCode 1202 - Smallest String With Swaps
+Approach: Use Union-Find to group indices that can be swapped, then sort the characters in each group. After sorting, we can place the characters back in their respective indices to form the smallest string.
+Time Complexity: O(n * α(n)) where α is the inverse Ackermann function
+Space Complexity: O(n) as we are using additional space for the parent and rank arrays, as well as the map to store indices in each group.
+*/
 
 import java.util.*;
 
