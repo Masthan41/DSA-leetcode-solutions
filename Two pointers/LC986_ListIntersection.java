@@ -1,9 +1,11 @@
+
 /*
 LeetCode 986 - Interval list intersection
 Approach: Two Pointers using two pointers to traverse both lists and find the intersection intervals.
 Time Complexity: O(m+n) where m is the length of firstList and n is the length of secondList
 Space Complexity: O(min(m,n)) for the result list
 */
+import java.util.*;
 
 class LC986_ListIntersection {
     public int[][] intervalIntersection(int[][] firstList, int[][] secondList) {
