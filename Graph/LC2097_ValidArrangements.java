@@ -1,3 +1,11 @@
+/*
+LeetCode 2097 - Valid Arrangement of Pairs
+Approach: Use a graph-based approach to find an Eulerian path in a directed graph. The pairs represent directed edges, and we need to find a path that visits every edge exactly once. We can use Hierholzer's algorithm to construct the Eulerian path.
+
+Time Complexity: O(E + V), where E is the number of edges (pairs) and V is the number of vertices (unique nodes in pairs). The DFS traversal visits each edge and vertex once.
+Space Complexity: O(E + V), for storing the adjacency list and the Eulerian path.
+*/
+
 import java.util.*;
 
 class LC2097_ValidArrangements {
@@ -48,7 +56,15 @@ class LC2097_ValidArrangements {
             result[i][0] = eulerPath.get(i);
             result[i][1] = eulerPath.get(i + 1);
         }
-
         return result;
+    }
+
+    public static void main(String[] args) {
+        LC2097_ValidArrangements solution = new LC2097_ValidArrangements();
+        int[][] pairs = { { 1, 2 }, { 2, 3 }, { 3, 4 }, { 4, 1 } };
+        int[][] result = solution.validArrangement(pairs);
+        for (int[] edge : result) {
+            System.out.println(Arrays.toString(edge));
+        }
     }
 }
