@@ -1,3 +1,10 @@
+/*
+LeetCode 2086 - Minimum Number of Food Buckets to Feed the Hamsters 
+Approach: Iterate through the string and for each 'H', check if there is a '.' to its right or left to place a bucket. If neither is available, return -1. Otherwise, increment the count of buckets and skip the next two positions if a bucket is placed to the right.
+Time Complexity: O(n) as we iterate through the string once.
+Space Complexity: O(1) as we use a constant amount of space for variables.
+*/
+
 class LC2086_MinimumBuckets {
     public int minimumBuckets(String hamsters) {
         int n = hamsters.length();
