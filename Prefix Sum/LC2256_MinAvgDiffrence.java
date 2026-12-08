@@ -1,3 +1,11 @@
+/*
+LeetCode 2256 - Minimum Average Difference
+Approach: Use prefix sum to calculate the left and right averages for each index, then find the index with the minimum absolute difference.
+
+Time Complexity: O(n) - traverse the array once to calculate the total sum and then again to find the minimum average difference.
+Space Complexity: O(1) - only a few variables are used for calculations.
+*/
+
 public class LC2256_MinAvgDiffrence {
     public int minimumAverageDifference(int[] nums) {
         int n = nums.length;
