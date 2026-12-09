@@ -1,9 +1,12 @@
+
 /*
 LeetCode 2301 - Match Substring After Replacement
 Approach: Use a HashMap to store the mappings of characters. For each substring of length equal to 'sub' in 's', check if it can be transformed into 'sub' using the mappings. If a character in 'sub' does not match the corresponding character in the substring and there is no valid mapping, then that substring cannot be transformed into 'sub'. If we find a valid transformation for any substring, return true.
 Time Complexity: O(n) as we are iterating through the string 's' and checking each substring of length equal to 'sub'.
 Space Complexity: O(n) as we are using a HashMap to store the mappings of characters.
 */
+
+import java.util.*;
 
 class LC2301_MatchingSubString {
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
