@@ -1,3 +1,10 @@
+/*
+LeetCode 2295 - Replace Elements in an Array
+Approach: Use a HashMap to store the index of each element in the array. For each operation, find the index of the element to be replaced using the HashMap, update the array, and update the HashMap with the new value and its index.
+Time Complexity: O(n) as we iterate through the operations and perform constant time operations for each.
+Space Complexity: O(n) as we use a HashMap to store the indices of the elements in the array.   
+*/
+
 import java.util.*;
 
 class LC2295_ReplaceElements {
