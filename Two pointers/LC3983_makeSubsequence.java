@@ -1,3 +1,12 @@
+/*
+LeetCode 3983 - Subsequence after one replacement
+Approach: Use a two-pointer technique to find the first and last indices in t that can be matched with s. Then check if there exists an index in s such that the left part of s can match with the left part of t and the right part of s can match with the right part of t after one replacement.
+Time Complexity: O(n + m) where n and m are the lengths of s and t respectively.
+Space Complexity: O(n) for the leftFirstFreeIdx and rightFirstFreeIdx arrays.
+*/
+
+import java.util.*;
+
 class LC3983_makeSubsequence {
     public boolean canMakeSubsequence(String s, String t) {
         int n = s.length();
