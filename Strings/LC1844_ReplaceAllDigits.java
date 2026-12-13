@@ -1,3 +1,10 @@
+/*
+LeetCode 1844 - Replace All Digits in a String
+Approach: Iterate through the string and replace each digit with the corresponding character.
+Time Complexity: O(n) as we iterate through the string once
+Space Complexity: O(n) for the StringBuilder used to build the result string
+*/
+
 class LC1844_ReplaceAllDigits {
     public char Replace(char ch, int x) {
         int ascii = (int) ch;
