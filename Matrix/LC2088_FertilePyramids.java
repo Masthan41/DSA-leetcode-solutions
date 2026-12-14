@@ -20,7 +20,6 @@ class LC2088_FertilePyramids {
 
         for (int i = 1; i < rows; i++) {
             for (int j = 1; j < cols - 1; j++) {
-                // Can grid[i][j] be the apex of an inverted pyramid?
                 if (grid[i][j] == 1 && grid[i - 1][j] >= 1) {
                     grid[i][j] = Math.min(grid[i - 1][j - 1], grid[i - 1][j + 1]) + 1;
                     result += grid[i][j] - 1;
@@ -44,6 +43,7 @@ class LC2088_FertilePyramids {
 
         return result;
     }
+
     public static void main(String[] args) {
         LC2088_FertilePyramids solution = new LC2088_FertilePyramids();
         int[][] grid = {
