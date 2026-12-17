@@ -5,8 +5,7 @@ Time Complexity: O(n) where n is the length of the input array. We traverse the 
 Space Complexity: O(1) as we only use a constant amount of extra space for variables.
 */
 
-
-class LC3872_LongestSequence{
+class LC3872_LongestSequence {
     public int longestArithmetic(int[] nums) {
         int n = nums.length;
         int result = 3;
@@ -20,7 +19,7 @@ class LC3872_LongestSequence{
             result = Math.max(result, Math.min(n, len + 1));
         }
 
-		//Explore merge cases
+        // Explore merge cases
         for (int i = 1; i + 1 < n; i++) {
             int gap = nums[i + 1] - nums[i - 1];
             if (gap % 2 != 0)
@@ -42,9 +41,10 @@ class LC3872_LongestSequence{
         }
         return result;
     }
+
     public static void main(String[] args) {
         LC3872_LongestSequence solution = new LC3872_LongestSequence();
-        int[] nums = {1, 3, 5, 7, 9};
+        int[] nums = { 1, 3, 5, 7, 9 };
         int result = solution.longestArithmetic(nums);
         System.out.println("Longest arithmetic subsequence length: " + result);
     }
