@@ -5,7 +5,7 @@ Time Complexity: O(n) - where n is the length of the string s
 Space Complexity: O(1) - we are using a fixed size array of length 26 to store the last index of each character
 */
 
-import java.util.Arrays;
+import java.util.*;
 
 class LC2262_AppealOfString {
     public long appealSum(String s) {
