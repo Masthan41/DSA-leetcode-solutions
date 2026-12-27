@@ -1,3 +1,11 @@
+/* LeetCode 1080 - Insufficient Nodes in the Root to Leaf Paths
+Approach: Use DFS to traverse the tree, keeping track of the sum of values from the root to each node. If a node is a leaf and the sum is less than the limit, remove it. Otherwise, keep it.
+
+Time Complexity: O(n) as we visit each node once
+Space Complexity: O(h) where h is the height of the tree (recursion stack)
+*/
+
+
 class LC1080_InsufficientNodes {
     public TreeNode InsufficientSubsets(TreeNode root, int limit, int sum) {
         if (root == null) {
