@@ -13,7 +13,7 @@ class LC2069_WalkingSimulationII {
     boolean moved = false;
     List<int[]> pos = new ArrayList<>();
 
-    public Robot(int width, int height) {
+    public LC2069_WalkingSimulationII(int width, int height) {
         // Bottom row (left to right) - East (0)
         for (int x = 0; x < width; x++) {
             pos.add(new int[]{x, 0, 0});
